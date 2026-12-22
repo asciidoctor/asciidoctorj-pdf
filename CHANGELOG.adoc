@@ -22,6 +22,7 @@ Improvement::
 Build Improvement::
 
 * Automate the pull request that upgrades Asciidoctor PDF after each new gem release (@abelsromero)
+* Align public_suffix gem version with Asciidoctor PDF dependencies, fixes the nightly build (@abelsromero)
 
 Known issues::
 
